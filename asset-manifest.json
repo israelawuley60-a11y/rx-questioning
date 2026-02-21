@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rx-questioning/static/css/main.e6c13ad2.css",
+    "main.js": "/rx-questioning/static/js/main.cc89b106.js",
+    "static/js/453.e0a2b5a0.chunk.js": "/rx-questioning/static/js/453.e0a2b5a0.chunk.js",
+    "index.html": "/rx-questioning/index.html",
+    "main.e6c13ad2.css.map": "/rx-questioning/static/css/main.e6c13ad2.css.map",
+    "main.cc89b106.js.map": "/rx-questioning/static/js/main.cc89b106.js.map",
+    "453.e0a2b5a0.chunk.js.map": "/rx-questioning/static/js/453.e0a2b5a0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.cc89b106.js"
+  ]
+}
